@@ -1,0 +1,19 @@
+name: mmm_project
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=2.4.2
+  - pandas=3.0.1
+  - matplotlib=3.10.8
+  - scipy=1.17.1
+  - scikit-learn=1.8.0
+  - openpyxl=3.1.2
+  - jupyter=1.0.0
+  - pip
+  - pip:
+    - pymc==5.28.1
+    - pymc-marketing==0.18.2
+    - plotly==6.6.0
+    - statsmodels==0.14.6
